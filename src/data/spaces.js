@@ -1,6 +1,11 @@
-export const SPACES = [
-  { id: 'aula-101', nombre: 'Aula 101', tipo: 'Aula', capacidad: 40 },
-  { id: 'lab-comp-1', nombre: 'Laboratorio de Cómputo 1', tipo: 'Laboratorio', capacidad: 30 },
-  { id: 'cancha-multi', nombre: 'Cancha Múltiple', tipo: 'Cancha', capacidad: 20 },
-  { id: 'sala-estudio-a', nombre: 'Sala de Estudio A', tipo: 'Sala de Estudio', capacidad: 8 }
+export const spaces = [
+  { id: 1, name: "Aula 101", type: "Aula", capacity: 30 },
+  { id: 2, name: "Aula 102", type: "Aula", capacity: 35 },
+  { id: 3, name: "Aula 103", type: "Aula", capacity: 25 },
+
+  { id: 4, name: "Laboratorio de Física", type: "Laboratorio", capacity: 20 },
+  { id: 5, name: "Laboratorio de Química", type: "Laboratorio", capacity: 18 },
+
+  { id: 6, name: "Cancha de Fútbol", type: "Cancha", capacity: 22 },
+  { id: 7, name: "Cancha de Baloncesto", type: "Cancha", capacity: 10 }
 ];

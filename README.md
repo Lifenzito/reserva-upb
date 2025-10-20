@@ -84,11 +84,8 @@ reserva-upb/
 
 ## Autor
 Lifeng Chen  
-Estudiante de Ingeniería de Sistemas — Universidad Pontificia Bolivariana  
+Universidad Pontificia Bolivariana  
 Medellín, Colombia  
 
 ---
 
-## Licencia
-Este proyecto fue desarrollado con fines académicos para la materia Ingeniería de Software.  
-Puede utilizarse con propósitos educativos y de aprendizaje.
